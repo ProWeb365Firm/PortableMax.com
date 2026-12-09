@@ -1,0 +1,22 @@
+/* Contact form (contact-us). */
+.pm-turnstile{min-height:65px;margin:4px 0 18px}
+.pm-form input[aria-invalid="true"],.pm-form textarea[aria-invalid="true"]{outline:2px solid #dc3232;outline-offset:1px;border-color:#dc3232 !important}
+.pm-form .checkbox-row input[aria-invalid="true"]+label{color:#dc3232}
+.pm-form .form-submit[disabled]{opacity:.7;cursor:progress}
+.pm-response{margin:16px 0 0;padding:10px 16px;border:2px solid #333;background:#fff;color:#222;font-size:.95rem;line-height:1.5}
+.pm-response[hidden]{display:none}
+.pm-response.pm-ok{border-color:#46b450}
+.pm-response.pm-err{border-color:#dc3232}
+.pm-banner{position:fixed;left:0;right:0;top:0;z-index:100000;padding:14px 48px 14px 20px;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.pm-banner.pm-ok{background:#2e7d32}.pm-banner.pm-err{background:#c62828}
+.pm-banner button{position:absolute;right:12px;top:8px;background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+
+.pm-form{max-width:640px;margin:20px 0}
+.pm-form .pm-field{margin:0 0 18px}
+.pm-form label{display:block;margin:0 0 6px;font-weight:600}
+.pm-form input[type="text"],.pm-form input[type="email"],.pm-form input[type="tel"],.pm-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #cfcfcf;background:#fff;color:#222;font:inherit;font-size:1.6rem;border-radius:2px}
+.pm-form textarea{min-height:160px;resize:vertical}
+.pm-form .pm-submit{display:inline-block;padding:10px 28px;border:0;background:#2a2a2a;color:#fff;font:inherit;font-size:1.6rem;cursor:pointer}
+.pm-form .pm-submit:hover{background:#000}
+.pm-form .pm-hint{font-weight:400;color:#777;font-size:1.4rem}
+.site-info .pm-footer-contact{margin:6px 0 0}
